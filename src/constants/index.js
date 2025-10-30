@@ -78,12 +78,12 @@ export const notificationImages = [notification4, notification3, notification2];
 export const companyLogos = [yourlogo, yourlogo, yourlogo, yourlogo, yourlogo];
 
 export const brainwaveServices = [
-  "Ethiopian Curriculum Aligned Content",
-  "Certified Teacher-Led Video Lessons",
-  "Offline Access for Low Connectivity",
-  "Amharic & English Language Support",
-  "Parent Progress Monitoring Dashboard",
-  "Affordable Pricing for Ethiopian Families",
+  "No-Code AI Tools for Beginners",
+  "Comprehensive AI Learning Paths",
+  "Certified AI Specialist Courses",
+  "Multilingual Support (English & Local Languages)",
+  "Business AI Integration Services",
+  "Affordable Pricing for Individuals & SMEs",
 ];
 
 export const brainwaveServicesIcons = [
@@ -97,8 +97,8 @@ export const brainwaveServicesIcons = [
 export const roadmap = [
   {
     id: "0",
-    title: "Localized Content Expansion",
-    text: "Adding more subjects aligned with Ethiopian educational standards and translating key materials into Amharic and other local languages.",
+    title: "AI Fundamentals Platform",
+    text: "Launching beginner-friendly AI courses and no-code tools designed for non-technical users to start their AI journey.",
     date: "September 2023",
     status: "done",
     imageUrl: roadmap1,
@@ -106,24 +106,24 @@ export const roadmap = [
   },
   {
     id: "1",
-    title: "Parent-Teacher Portal",
-    text: "Developing communication tools for parents and teachers to monitor student progress and collaborate effectively.",
+    title: "Enterprise AI Solutions",
+    text: "Developing customized AI integration services for businesses looking to transform their operations with artificial intelligence.",
     date: "December 2023",
     status: "progress",
     imageUrl: roadmap2,
   },
   {
     id: "2",
-    title: "Offline Learning Mode",
-    text: "Implementing features that allow students to download lessons for offline access, crucial for areas with limited internet.",
+    title: "AI Tool Marketplace",
+    text: "Creating a platform where users can access and deploy pre-built AI solutions without technical expertise.",
     date: "March 2024",
     status: "done",
     imageUrl: roadmap3,
   },
   {
     id: "3",
-    title: "Exam Preparation Hub",
-    text: "Creating specialized resources for Ethiopian national exams with practice tests and performance analytics.",
+    title: "Advanced AI Certification",
+    text: "Introducing specialized certification programs for AI developers, data scientists, and AI business strategists.",
     date: "June 2024",
     status: "progress",
     imageUrl: roadmap4,
@@ -131,21 +131,21 @@ export const roadmap = [
 ];
 
 export const collabText =
-  "Gobez Academy combines Ethiopian educational expertise with cutting-edge technology to deliver quality learning accessible to all students.";
+  "Lawh AI bridges the gap between complex artificial intelligence and everyday users, making cutting-edge technology accessible to everyone regardless of technical background.";
 
 export const collabContent = [
   {
     id: "0",
-    title: "Curriculum-Aligned",
+    title: "AI Democratization",
     text: collabText,
   },
   {
     id: "1",
-    title: "Teacher-Approved",
+    title: "No-Code Focus",
   },
   {
     id: "2",
-    title: "Parent-Friendly",
+    title: "Real-World Applications",
   },
 ];
 
@@ -211,40 +211,40 @@ export const collabApps = [
 export const pricing = [
   {
     id: "0",
-    title: "Basic",
-    description: "Access to core subjects and limited features",
+    title: "Starter",
+    description: "Perfect for beginners starting their AI journey",
     price: "0",
     features: [
-      "Free access to mathematics and science basics",
-      "Sample lessons from all grade levels",
-      "Community support forum access",
-      "Limited progress tracking",
+      "Access to AI fundamentals course",
+      "Basic no-code AI tools",
+      "Community support forum",
+      "Limited AI model access",
     ],
   },
   {
     id: "1",
-    title: "Premium",
-    description: "Full curriculum access with premium features",
-    price: "199",
+    title: "Professional",
+    description: "Complete AI toolkit for individuals and professionals",
+    price: "299",
     features: [
-      "Complete Ethiopian curriculum coverage",
-      "Unlimited access to all subjects and grades",
-      "Detailed progress reports and analytics",
+      "All AI courses and certifications",
+      "Advanced no-code AI tools",
       "Priority customer support",
-      "Parent monitoring dashboard",
+      "Business AI integration templates",
+      "Monthly AI tool credits",
     ],
   },
   {
     id: "2",
-    title: "School",
-    description: "Custom solutions for schools and institutions",
+    title: "Enterprise",
+    description: "Custom AI solutions for businesses and organizations",
     price: null,
     features: [
-      "Bulk licensing for classrooms",
-      "Administrator dashboard",
-      "Custom content integration",
-      "Teacher training and support",
-      "Detailed performance analytics",
+      "Custom AI model development",
+      "Dedicated AI specialist",
+      "White-label solutions",
+      "API access and integration",
+      "24/7 premium support",
     ],
   },
 ];
@@ -252,16 +252,16 @@ export const pricing = [
 export const benefits = [
   {
     id: "0",
-    title: "Ethiopian Curriculum Focus",
-    text: "All content is specifically designed to align with Ethiopia's national education standards and examination requirements.",
+    title: "AI for Everyone",
+    text: "No technical background required - our platform makes artificial intelligence accessible to users of all skill levels.",
     backgroundUrl: "./src/assets/benefits/card-1.svg",
     iconUrl: benefitIcon1,
     imageUrl: benefitImage2,
   },
   {
     id: "1",
-    title: "Expert Ethiopian Educators",
-    text: "Our lessons are created and delivered by certified Ethiopian teachers who understand the local education context.",
+    title: "Industry Expert Instructors",
+    text: "Learn from AI professionals and industry leaders who break down complex concepts into easy-to-understand lessons.",
     backgroundUrl: "./src/assets/benefits/card-2.svg",
     iconUrl: benefitIcon2,
     imageUrl: benefitImage2,
@@ -269,16 +269,16 @@ export const benefits = [
   },
   {
     id: "2",
-    title: "Accessible Anywhere",
-    text: "Students can learn from home, school, or anywhere with our mobile-friendly platform designed for Ethiopian internet conditions.",
+    title: "Practical AI Tools",
+    text: "Access ready-to-use AI tools that solve real-world problems for businesses, creators, and everyday users.",
     backgroundUrl: "./src/assets/benefits/card-3.svg",
     iconUrl: benefitIcon3,
     imageUrl: benefitImage2,
   },
   {
     id: "3",
-    title: "Multilingual Support",
-    text: "Key materials available in both Amharic and English to support better understanding for all students.",
+    title: "Multi-Language Support",
+    text: "Learn and use AI in your preferred language with comprehensive support for global accessibility.",
     backgroundUrl: "./src/assets/benefits/card-4.svg",
     iconUrl: benefitIcon4,
     imageUrl: benefitImage2,
@@ -286,16 +286,16 @@ export const benefits = [
   },
   {
     id: "4",
-    title: "Exam Preparation",
-    text: "Specialized resources for Ethiopian national exams including practice tests and past paper solutions.",
+    title: "Career Advancement",
+    text: "Get certified in AI specialties that are in high demand across industries worldwide.",
     backgroundUrl: "./src/assets/benefits/card-5.svg",
     iconUrl: benefitIcon1,
     imageUrl: benefitImage2,
   },
   {
     id: "5",
-    title: "Affordable Quality",
-    text: "Premium education at a fraction of traditional tutoring costs, with scholarships available for needy students.",
+    title: "Cost-Effective Innovation",
+    text: "Access premium AI education and tools at a fraction of traditional costs, with flexible payment options.",
     backgroundUrl: "./src/assets/benefits/card-6.svg",
     iconUrl: benefitIcon2,
     imageUrl: benefitImage2,
